@@ -1,0 +1,5 @@
+# 時刻處理研究（notebook 03_1、04_1、05_1）額外用到的套件。
+# 先安裝 requirements.txt；scipy 通常已隨 LightGBM 一起安裝，這裡釘住版本以確保可重現。
+#
+# 升降段搬移以線性規劃求解（scipy.optimize.linprog，HiGHS）。
+scipy==1.18.0

@@ -1,0 +1,42 @@
+{
+  "label": "main",
+  "reference_run": "20261001_155046_notebook_04_tuning",
+  "n_windows": 168,
+  "created": "2026-12-20T11:58:17",
+  "runtime_seconds": 1540.2,
+  "data_fingerprint": {
+    "manifest_sha256": "ef72d579a4e538d7599be17f778a60dc6d2eb64f0ad6705267b68be07d77f1ef",
+    "data_matches_manifest": true,
+    "files_changed": []
+  },
+  "settings": {
+    "RAMP_SHRINKAGE_ALPHA": 5.0,
+    "RAMP_LEARNED_MIX": 0.7,
+    "RAMP_NAIVE_WEEKS": 4,
+    "RELOCATION_MARGIN_MW": 0.01,
+    "TIMING_LEARNED_MIX": 0.7,
+    "RANDOM_SEED": 42
+  },
+  "ablation_variants": {
+    "A0": "同星期中位數",
+    "A1": "條件經驗分布＋眾數",
+    "A2": "條件經驗分布＋貝氏決策",
+    "A3": "A2＋近期同星期（t_night）",
+    "A4": "A3＋學習式修正（最終模型）",
+    "A5": "A4 的機率分布＋眾數"
+  },
+  "ramp_variants": {
+    "R0": "現行合成曲線（不預測升降時刻）",
+    "R1": "同星期中位數",
+    "R2": "條件經驗分布＋眾數",
+    "R3": "條件經驗分布＋貝氏決策",
+    "R4": "R3＋學習式修正"
+  },
+  "reproduction_check": {
+    "ok": true,
+    "n_days": 504,
+    "time_mismatches": 0,
+    "max_curve_gap_mw": 0.0
+  },
+  "n_repairs": 34
+}
